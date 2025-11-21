@@ -1,0 +1,1 @@
+Décrivez les éventuelles modifications ou changements de direction par rapport à votre présentation du concept. Précisez si elles sont majeures ou mineures. Ces évolutions ne sont pas pénalisées, elles montrent votre capacité à discuter, évoluer et vous adapter.
