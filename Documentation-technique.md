@@ -27,9 +27,9 @@ Les échanges entre le client et le serveur se font principalement via des requ�
 
 ---
 
-## Structure du projet
-
-/Assets
+## Structure du projet    
+    
+/Assets    
 ├── /Images    
 │ └── /Listes (images associées aux listes)    
 ├── /Pages    
