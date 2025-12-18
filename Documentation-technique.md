@@ -30,23 +30,22 @@ Les échanges entre le client et le serveur se font principalement via des requ�
 ## Structure du projet
 
 /Assets
- ├── /Images
- │    └── /Listes              (images associées aux listes)
- ├── /Pages
- │    ├── game.html             (page de jeu)
- │    ├── creationListe.html    (création de listes)
- │    ├── compte.html           (connexion / inscription – interface)
- │    └── explorer.php          (exploration des listes)
- ├── /Scripts
- │    ├── /Game
- │    │    ├── script.js
- │    │    └── retrieveOpponents.php
- │    └── /CreationListes
- │         ├── creationListes.js
- │         └── creationListes.php
- └── /Styles
-      └── style.css
-
+├── /Images
+│ └── /Listes (images associées aux listes)
+├── /Pages
+│ ├── game.html (page de jeu)
+│ ├── creationListe.html (création de listes)
+│ ├── compte.html (connexion / inscription – interface)
+│ └── explorer.php (exploration des listes)
+├── /Scripts
+│ ├── /Game
+│ │ ├── script.js
+│ │ └── retrieveOpponents.php
+│ └── /CreationListes
+│ ├── creationListes.js
+│ └── creationListes.php
+└── /Styles
+└── style.css
 ---
 
 ## Description des pages principales
